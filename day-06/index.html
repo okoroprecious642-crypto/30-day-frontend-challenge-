@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registration form </title>
+</head>
+
+<body>
+  <h1>Student Registration Form</h1>
+  <form action ="#" method="post">
+    <fieldset>
+      <legend>Student Details</legend>
+      
+      <label for="fullname">Full  Name:</label>
+      <input type="text" id="fullname" name="fullname" required>
+      
+      <br><br>
+      
+      <label for="email">Email:</label>
+      <input type="text" id="email" name="email" required>
+      
+      <br><br>
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" required>
+      
+      <br><br>
+      <label for="dob">Date Of Birth:</label>
+      <input type="date" id="dob" name="dob">
+      
+      <br><br>
+      <label>Gender:</label>
+      
+      <input type="radio" id="male" name="gender" value="male" required>
+      <label for="male">Male</label>
+      
+      <input type="radio" id="female" name="gender" value="female" required>
+      <label for="female">Female</female>
+     
+      <input type="radio" id="other" name="gender" value="other" required>
+      <label for="other">Other</label>
+      
+      <br><br>
+      <label for="course">Select Course:</label>
+      <select id="Course" name="course" required>
+        <option value="">--select course--</option>
+        <option value="Html">Html</option>
+        <option value="Css">Css</option>
+        <option value ="Javascript">Javascript</option>
+        </select>
+        
+        <br><br>
+        <label>interest:</label>
+        
+        <input type="checkbox" id="webdev" name="interest" value="webdev">
+        <label for="webdev">Web Development</label>
+        
+        <input type="checkbox" id="coding" name="interest" value="coding">
+        <label for="coding">Coding</label>
+        
+        <input type="checkbox" id="datasci" name="interest" value="datasci">
+        <label for="datacsi">Datascience</label>
+        
+        <br><br>
+        <label for="message">Reason For Your Choice Of Course:</label>
+        <br>
+        <textarea id="message" name="message" rows="5" cols="55" placeholder="Tell us your reason for choosing this course..." required></textarea>
+        </fieldset>
+        <br><br>
+        
+        <button type="submit">Submit</button>
+        <button type="reset">Rest</button>
+        </form>
+        
+      
+  
+</body>
+
+</html>
